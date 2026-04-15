@@ -169,3 +169,4 @@ while running:
     pygame.display.flip()
     pygame.time.Clock().tick(60)
 pygame.quit()
+input("Нажмите Enter, чтобы выйти")
