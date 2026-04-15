@@ -167,6 +167,6 @@ while running:
     draw()
 
     pygame.display.flip()
-    pygame.time.Clock().tick(60)
+    clock.tick(60)
 pygame.quit()
 input("Нажмите Enter, чтобы выйти")
